@@ -1,0 +1,57 @@
+{
+  "name": "Cobalt Night Glass",
+  "description": "Matched deep midnight navy channel sidebar and headers with translucent chat",
+  "authors": [
+    {
+      "name": "ninja_0426aw",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#04081400", "#04081400"],
+    "BACKGROUND_SECONDARY": ["#050a18", "#050a18"],
+    "BACKGROUND_SECONDARY_ALT": ["#040814", "#040814"],
+    "BACKGROUND_TERTIARY": ["#03060f", "#03060f"],
+    "BACKGROUND_FLOATING": ["#070e21", "#070e21"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#040814", "#040814"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#050a18", "#050a18"],
+    "BG_BASE_PRIMARY": ["#040814", "#040814"],
+    "BG_BASE_SECONDARY": ["#050a18", "#050a18"],
+    "BG_BASE_TERTIARY": ["#03060f", "#03060f"],
+    "BG_SURFACE_RAISED": ["#081126", "#081126"],
+    "BG_SURFACE_OVERLAY": ["#060d1f", "#060d1f"],
+    "CHAT_BACKGROUND": ["#04081400", "#04081400"],
+    "CHAT_INPUT_CONTAINER_BACKGROUND": ["#060c1d", "#060c1d"],
+    "CHANNELTEXTAREA_BACKGROUND": ["#060c1d", "#060c1d"],
+    "CARD_PRIMARY_BG": ["#070e21cc", "#070e21cc"],
+    "CARD_SECONDARY_BG": ["#050a18cc", "#050a18cc"],
+    "HEADER_PRIMARY": ["#edf4ff", "#edf4ff"],
+    "HEADER_SECONDARY": ["#8ea8d6", "#8ea8d6"],
+    "TEXT_NORMAL": ["#eaf2ff", "#eaf2ff"],
+    "TEXT_MUTED": ["#6f8ab8", "#6f8ab8"],
+    "INTERACTIVE_ACTIVE": ["#ffffff", "#ffffff"],
+    "INTERACTIVE_NORMAL": ["#8ea8d6", "#8ea8d6"],
+    "INTERACTIVE_HOVER": ["#cce0ff", "#cce0ff"],
+    "CHANNEL_ICON": ["#4d94ff", "#4d94ff"],
+    "BRAND_EXPERIMENTAL": ["#2b7fff", "#2b7fff"]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#edf4ff",
+    "PRIMARY_200": "#c4d9f7",
+    "PRIMARY_300": "#8ea8d6",
+    "PRIMARY_400": "#647fa8",
+    "PRIMARY_500": "#101c38",
+    "PRIMARY_600": "#040814",
+    "PRIMARY_630": "#050a18",
+    "PRIMARY_660": "#060c1d",
+    "PRIMARY_700": "#03060f",
+    "PRIMARY_800": "#02040a",
+    "BRAND_500": "#2b7fff"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/ninja0426aw/Dctheme2/main/cf7b012dddb2720c3d4699415f3899d.jpg",
+    "alpha": 0.65,
+    "blur": 0
+  },
+  "spec": 2
+}
